@@ -1,19 +1,20 @@
 {
   "noticias": [
     {
+      "fecha": "2026-12-20",
+      "categoria": "Actualización",
+      "titulo": "AltGenStudio Launcher v2.2.6",
+      "imagen": "assets/noticias/v2-2-6.svg",
+      "resumen": "Ya está disponible la v2.2.6: skins AltGenSkin con soporte Classic/Slim, Discord Rich Presence, indicador de actualizaciones y mejoras de interfaz.",
+      "contenido": "La versión 2.2.6 del launcher ya está disponible y se instalará automáticamente la próxima vez que lo abras.\n\nNovedades principales:\n\n- Sincronización de skins AltGenSkin, con soporte para los modelos Classic y Slim.\n- Integración con Discord Rich Presence: tus amigos verán a qué estás jugando.\n- Nuevo indicador de actualizaciones pendientes en el launcher.\n- Mejoras en la pestaña de noticias.\n- Ajustes y correcciones en la interfaz.\n\nDescarga directa: https://github.com/pandykornio/altgen-cdn/releases/download/v2.2.6/AltGenStudio-Launcher-Setup-2.2.6.exe\n\nSi encuentras algún problema, repórtalo en el canal #soporte de nuestro Discord. ¡Gracias por jugar!"
+    },
+    {
       "fecha": "2026-12-18",
       "categoria": "Actualización",
       "titulo": "Launcher v2.2.5 ya disponible",
       "imagen": "assets/noticias/v2-2-5.svg",
       "resumen": "Arranque más rápido, nuevo gestor de descargas y corrección de errores reportados por la comunidad.",
       "contenido": "La versión 2.2.5 del launcher ya está disponible y se instalará automáticamente la próxima vez que lo abras.\n\nNovedades principales:\n\n- Arranque hasta un 40% más rápido.\n- Nuevo gestor de descargas con reanudación automática.\n- Opción para elegir la carpeta de instalación.\n- Corrección de errores de inicio de sesión en algunos equipos.\n\nSi encuentras algún problema, repórtalo en el canal #soporte de nuestro Discord. ¡Gracias por jugar!"
-    },
-    {
-      "fecha": "2026-12-10",
-      "categoria": "Evento",
-      "titulo": "Evento de invierno: del 20 al 31 de diciembre",
-      "resumen": "Retos diarios, recompensas exclusivas y un torneo comunitario para cerrar el año.",
-      "contenido": "Llega el evento de invierno de AltGenStudio. Durante once días habrá retos diarios con recompensas exclusivas que solo podrás conseguir en estas fechas.\n\nEl 31 de diciembre celebraremos un torneo comunitario retransmitido en directo. Las inscripciones se abren en Discord el 20 de diciembre.\n\nAsegúrate de tener el launcher actualizado a la v2.2.5 para participar."
     }
   ]
 }

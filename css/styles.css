@@ -313,19 +313,23 @@ h1, h2, h3 { margin: 0; font-weight: 400; line-height: 1.05; }
   background: url("../assets/launcher/images/retro/checker.svg") 0 0 / 10px 10px repeat;
   opacity: .035;
 }
+/* El bloque se centra por altura (su proporción es 285:328) y queda un poco
+   por encima del centro para dejar sitio a la sombra y a la etiqueta inferior. */
 .visual__block {
-  position: relative; z-index: 2;
-  width: 62%; height: auto;
-  filter: drop-shadow(0 0 18px rgba(127, 209, 147, 0.22));
+  position: absolute; z-index: 2;
+  left: 50%; top: 45%;
+  height: 60%; width: auto;
+  translate: -50% -50%;
+  filter: drop-shadow(0 0 16px rgba(127, 209, 147, 0.2));
   animation: float 6s ease-in-out infinite;
 }
 @keyframes float {
-  0%, 100% { transform: translateY(-6px); }
-  50% { transform: translateY(8px); }
+  0%, 100% { transform: translateY(-5px); }
+  50% { transform: translateY(5px); }
 }
 .visual__shadow {
-  position: absolute; z-index: 1; left: 50%; bottom: 12%;
-  width: 46%; height: 8%;
+  position: absolute; z-index: 1; left: 50%; bottom: 15%;
+  width: 44%; height: 6%;
   translate: -50% 0;
   background: radial-gradient(closest-side, rgba(0, 0, 0, 0.45), transparent);
   animation: shadow 6s ease-in-out infinite;

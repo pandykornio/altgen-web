@@ -6,11 +6,11 @@ Sitio estático (HTML + CSS + JS puro) listo para Cloudflare Pages.
 
 ```
 index.html          Página principal
-css/styles.css      Estilos (color de acento en --accent)
+css/styles.css      Estilos retro-terminal (paleta del launcher en :root)
 js/config.js        Enlaces de descarga, Discord, redes y versión
 js/main.js          Lógica: enlaces, noticias y modal
 noticias.json       Noticias y eventos
-assets/             Favicon e imágenes de noticias
+assets/             Imágenes de noticias y assets del launcher (assets/launcher/)
 _headers            Cabeceras para Cloudflare Pages
 ```
 
@@ -29,7 +29,7 @@ _headers            Cabeceras para Cloudflare Pages
   }
   ```
   `imagen` y `contenido` son opcionales. Se ordenan solas por fecha (más reciente primero).
-  Categorías con color propio: `Evento`, `Actualización`; cualquier otra usa el acento morado.
+  Categorías con color propio: `Actualización` (verde), `Evento` (ámbar), `Aviso`/`Mantenimiento` (rojo); cualquier otra usa el verde salvia.
 
 ## Probar en local
 

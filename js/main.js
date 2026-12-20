@@ -19,6 +19,14 @@
   });
   document.getElementById("year").textContent = new Date().getFullYear();
 
+  /* ---------- Reloj de la barra de terminal ---------- */
+  const clock = document.getElementById("sys-clock");
+  if (clock) {
+    const tick = () => (clock.textContent = new Date().toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false }));
+    tick();
+    setInterval(tick, 1000);
+  }
+
   /* ---------- Utilidades ---------- */
   const escapeHTML = (str = "") =>
     String(str).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -52,12 +60,20 @@
   const modalImg = modal.querySelector(".modal__img");
   let news = [];
 
+  const pad = (n) => String(n).padStart(2, "0");
+  // Nombre de "archivo" para la tarjeta y el modal: actualizacion_2026-12-18.log
+  const fileName = (item) => `${slug(item.categoria) || "noticia"}_${item.fecha || "sin-fecha"}.log`;
+
   function cardHTML(item, index) {
     const media = item.imagen
       ? `<img class="news-card__img" src="${escapeHTML(item.imagen)}" alt="" loading="lazy" />`
-      : `<div class="news-card__placeholder" aria-hidden="true">AltGen</div>`;
+      : `<span class="news-card__placeholder" aria-hidden="true"><img src="assets/launcher/images/retro/logo-stamp.svg" alt="" width="64" height="64" /></span>`;
     return `
       <button type="button" class="news-card" data-index="${index}" aria-haspopup="dialog">
+        <span class="news-card__head" aria-hidden="true">
+          <span class="news-card__head-id"><span class="icon icon--news"></span>MOD.${pad(index + 1)}</span>
+          <span>${escapeHTML(fileName(item))}</span>
+        </span>
         ${media}
         <div class="news-card__body">
           <div class="news-card__meta">
@@ -66,7 +82,7 @@
           </div>
           <h3>${escapeHTML(item.titulo)}</h3>
           <p>${escapeHTML(item.resumen)}</p>
-          <span class="news-card__more">Leer más →</span>
+          <span class="news-card__more">&gt; LEER_MÁS<span aria-hidden="true"> _</span></span>
         </div>
       </button>`;
   }
@@ -85,6 +101,7 @@
     const date = document.getElementById("modal-date");
     date.textContent = formatDate(item.fecha);
     date.setAttribute("datetime", item.fecha || "");
+    document.getElementById("modal-file").textContent = fileName(item);
     document.getElementById("modal-title").textContent = item.titulo || "";
     document.getElementById("modal-content").innerHTML = renderContent(item.contenido || item.resumen);
     modal.showModal();
@@ -113,11 +130,11 @@
         .sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)));
       grid.innerHTML = news.length
         ? news.map(cardHTML).join("")
-        : '<p class="news-status">Aún no hay noticias. ¡Vuelve pronto!</p>';
+        : '<p class="news-status">&gt; 0 registros. Aún no hay noticias, ¡vuelve pronto!</p>';
     } catch (err) {
       console.error("No se pudieron cargar las noticias:", err);
       grid.innerHTML =
-        '<p class="news-status">No se pudieron cargar las noticias. Si abriste el archivo directamente, usa un servidor local (ver README).</p>';
+        '<p class="news-status news-status--error">[ ERROR ] No se pudieron cargar las noticias. Si abriste el archivo directamente, usa un servidor local (ver README).</p>';
     }
   }
 

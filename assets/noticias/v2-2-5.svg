@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <defs>
+    <radialGradient id="a" cx="30%" cy="25%" r="70%">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="b" cx="80%" cy="80%" r="60%">
+      <stop offset="0" stop-color="#6366f1" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="#12121c"/>
+  <rect width="1280" height="720" fill="url(#a)"/>
+  <rect width="1280" height="720" fill="url(#b)"/>
+  <text x="640" y="360" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="150" font-weight="700" fill="#fff">v2.2.5</text>
+  <text x="640" y="450" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="40" fill="#c4b5fd" letter-spacing="8">ALTGENSTUDIO LAUNCHER</text>
+</svg>

@@ -1,0 +1,9 @@
+# Cabeceras para Cloudflare Pages
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+
+# Las noticias siempre frescas
+/noticias.json
+  Cache-Control: no-cache

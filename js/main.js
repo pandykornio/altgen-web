@@ -40,17 +40,34 @@
   const slug = (s = "") =>
     s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "");
 
-  // El contenido completo admite párrafos separados por línea en blanco
-  // y listas con líneas que empiezan por "- ".
+  // URLs http(s) del texto -> enlaces que abren en otra pestaña. Todo se escapa: el texto normal,
+  // el href y el texto del enlace; solo se aceptan http:// y https:// (nunca javascript:).
+  // La puntuación final (".", ",", ")"...) se queda fuera del enlace.
+  const URL_RE = /https?:\/\/[^\s<>"']+/g;
+  const linkify = (str = "") => {
+    const text = String(str);
+    let out = "";
+    let last = 0;
+    for (const m of text.matchAll(URL_RE)) {
+      const url = m[0].replace(/[.,;:!?)\]]+$/, "");
+      out += escapeHTML(text.slice(last, m.index));
+      out += `<a href="${escapeHTML(url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(url)}</a>`;
+      last = m.index + url.length;
+    }
+    return out + escapeHTML(text.slice(last));
+  };
+
+  // El contenido completo admite párrafos separados por línea en blanco,
+  // listas con líneas que empiezan por "- " y URLs clicables.
   const renderContent = (text = "") =>
     String(text)
       .split(/\n\s*\n/)
       .map((block) => {
         const lines = block.split("\n");
         if (lines.every((l) => l.trim().startsWith("- "))) {
-          return "<ul>" + lines.map((l) => `<li>${escapeHTML(l.trim().slice(2))}</li>`).join("") + "</ul>";
+          return "<ul>" + lines.map((l) => `<li>${linkify(l.trim().slice(2))}</li>`).join("") + "</ul>";
         }
-        return `<p>${escapeHTML(block).replace(/\n/g, "<br>")}</p>`;
+        return `<p>${linkify(block).replace(/\n/g, "<br>")}</p>`;
       })
       .join("");
 

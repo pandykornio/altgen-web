@@ -1,6 +1,13 @@
 {
   "noticias": [
     {
+      "fecha": "2026-12-24",
+      "categoria": "Actualización",
+      "titulo": "AltGenStudio Launcher v2.2.7",
+      "resumen": "Ya está disponible la v2.2.7: descargas más estables, progreso real, corrección de cuelgues al 100% y un solo control de RAM con el valor recomendado por instancia.",
+      "contenido": "La versión 2.2.7 del launcher ya está disponible y se instalará automáticamente la próxima vez que lo abras.\n\nNovedades principales:\n\n- Descargas más estables: si la conexión se corta o el servidor no responde, el launcher reintenta en lugar de quedarse esperando.\n- Progreso real: la barra ya no se queda parada en torno al 80%.\n- Corregidos los cuelgues al llegar al 100% sin que se abriera el juego. Si algo falla, ahora se explica el motivo.\n- Nuevo archivo launcher.log para ayudarnos a resolver problemas; se abre desde Ajustes → Launcher.\n- Un solo control de RAM en Ajustes → Java, con la cantidad recomendada para cada instancia y ajustada a tu PC.\n- Tus opciones de Minecraft (teclas, gráficos y sonido) ya no se restablecen al iniciar La Deuda.\n\nVer la versión: https://github.com/pandykornio/altgen-cdn/releases/tag/v2.2.7\n\nSi encuentras algún problema, repórtalo en el canal #soporte de nuestro Discord. ¡Gracias por jugar!"
+    },
+    {
       "fecha": "2026-12-20",
       "categoria": "Actualización",
       "titulo": "AltGenStudio Launcher v2.2.6",

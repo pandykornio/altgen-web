@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" shape-rendering="crispEdges">
+  <!-- AltGenStudio: portada de noticia v2.2.7 (paleta retro-terminal del launcher) -->
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#88d4a7" stroke-opacity=".07" stroke-width="2"/>
+    </pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000" fill-opacity=".12"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="48%" r="55%">
+      <stop offset="0" stop-color="#7fd193" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#7fd193" stop-opacity="0"/>
+    </radialGradient>
+    <g id="star" fill="#88d4a7">
+      <rect x="9" y="0" width="3" height="21"/><rect x="0" y="9" width="21" height="3"/><rect x="6" y="6" width="9" height="9"/>
+    </g>
+  </defs>
+
+  <!-- Fondo -->
+  <rect width="1280" height="720" fill="#132220"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <rect width="1280" height="720" fill="url(#glow)"/>
+
+  <!-- Doble marco -->
+  <rect x="36" y="36" width="1208" height="648" fill="none" stroke="#467367" stroke-width="4"/>
+  <rect x="48" y="48" width="1184" height="624" fill="none" stroke="#5e9985" stroke-width="2" stroke-opacity=".75"/>
+
+  <!-- Barra de ventana -->
+  <rect x="50" y="50" width="1180" height="52" fill="#5e9985" fill-opacity=".12"/>
+  <rect x="50" y="101" width="1180" height="2" fill="#467367"/>
+  <rect x="74" y="68" width="16" height="16" fill="#e8776b"/>
+  <rect x="98" y="68" width="16" height="16" fill="#f2cf7e"/>
+  <rect x="122" y="68" width="16" height="16" fill="#7fd193"/>
+  <text x="162" y="83" font-family="Consolas, 'Courier New', monospace" font-size="20" letter-spacing="2" fill="#88d4a7" fill-opacity=".6">altgen@studio:~$ ./update --version</text>
+  <text x="1206" y="83" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="20" font-weight="700" letter-spacing="2" fill="#f2cf7e">[ OK ]</text>
+
+  <!-- Esquinas técnicas -->
+  <g fill="#88d4a7">
+    <rect x="80" y="130" width="40" height="4"/><rect x="80" y="130" width="4" height="40"/>
+    <rect x="1160" y="130" width="40" height="4"/><rect x="1196" y="130" width="4" height="40"/>
+    <rect x="80" y="636" width="40" height="4"/><rect x="80" y="600" width="4" height="40"/>
+    <rect x="1160" y="636" width="40" height="4"/><rect x="1196" y="600" width="4" height="40"/>
+  </g>
+
+  <!-- Estrellas pixel -->
+  <use href="#star" x="210" y="190"/>
+  <use href="#star" x="1040" y="200" opacity=".6"/>
+  <use href="#star" x="1000" y="560"/>
+  <use href="#star" x="250" y="540" opacity=".5"/>
+
+  <!-- Texto -->
+  <text x="640" y="250" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="28" letter-spacing="6" fill="#69b88a">&gt; NUEVA VERSIÓN DISPONIBLE</text>
+  <text x="646" y="426" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="170" font-weight="700" fill="#2c5a45">v2.2.7</text>
+  <text x="640" y="420" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="170" font-weight="700" fill="#f2cf7e">v2.2.7</text>
+  <rect x="420" y="462" width="440" height="3" fill="#467367"/>
+  <text x="640" y="520" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="34" font-weight="700" letter-spacing="10" fill="#f2eadc">ALTGENSTUDIO LAUNCHER</text>
+
+  <!-- Líneas de escaneo -->
+  <rect width="1280" height="720" fill="url(#scan)"/>
+</svg>
